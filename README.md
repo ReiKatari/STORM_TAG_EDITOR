@@ -17,6 +17,28 @@
 
 **STORM TAG EDITOR** - пакетный редактор метаданных (ID3, Vorbis Comments, APEv2, MP4 Tags) для музыкальных аудиофайлов распространенных форматов, включая MP3, FLAC, M4A, OGG, WAV, APE и OPUS. Приложение предназначено для массовой правки тегов (артист, альбом, название трека, номер, год, жанр, композитор и тексты песен LRC), встраивания, извлечения и масштабирования обложек альбомов в высоком разрешении, нормализации громкости по стандарту ReplayGain, парсинга метаданных из структуры папок и имен файлов, а также автоматического переименования треков на диске по пользовательским шаблонам. Репозиторий содержит исходные Python-модули, пакетные скрипты запуска, графические ресурсы и готовый исполняемый файл для Windows.
 
+
+<details>
+<summary><strong>Скриншоты интерфейса</strong></summary>
+
+<p align="center">
+  <img src="assets/screenshots/about.png" alt="Интерфейс STORM TAG EDITOR - about" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/converter.png" alt="Интерфейс STORM TAG EDITOR - converter" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/settings.png" alt="Интерфейс STORM TAG EDITOR - settings" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/tracks.png" alt="Интерфейс STORM TAG EDITOR - tracks" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/visualizer.png" alt="Интерфейс STORM TAG EDITOR - visualizer" width="900"/>
+</p>
+
+</details>
+
 ## Происхождение и форки
 
 Оригинальная разработка для пакетной обработки музыкальных библиотек, сочетающая исходные модули на Python и пакетные сценарии запуска (`.bat`) в репозитории с архитектурой, описанной на базе библиотек TagLib-Sharp и мультимедийного движка FFmpeg.
