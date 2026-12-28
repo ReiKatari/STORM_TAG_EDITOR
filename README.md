@@ -63,14 +63,14 @@
 
 <div>
 
-**Leistungsstarker Batch-Metadaten-Editor fuer Audiodateien mit High-Res-Albumcovern, ReplayGain-Normalisierung und musterbasierter Umbenennung.**
+**Leistungsstarker Batch-Metadaten-Editor für Audiodateien mit High-Res-Albumcovern, ReplayGain-Normalisierung und musterbasierter Umbenennung.**
 
-- Stapelverarbeitung von Metadaten (ID3, Vorbis Comments, APEv2, MP4) fuer MP3, FLAC, M4A, OGG, WAV, APE und OPUS.
+- Stapelverarbeitung von Metadaten (ID3, Vorbis Comments, APEv2, MP4) für MP3, FLAC, M4A, OGG, WAV, APE und OPUS.
 - Einbetten, Extrahieren, Skalieren und Entfernen hochaufloesender Albumcover direkt in Audiodateien.
-- Lautstaerkenormalisierung ueber ReplayGain sowie Verwaltung von Songtexten im LRC-Format.
+- Lautstaerkenormalisierung über ReplayGain sowie Verwaltung von Songtexten im LRC-Format.
 - Automatisches Umbenennen nach konfigurierbaren Mustern und Tag-Parsing aus Ordnerstrukturen und Dateinamen.
 
-Laden Sie die Windows-Ausfuehrungsdatei ueber die Seite Releases herunter oder starten Sie die Python-Quelldateien und ziehen Sie Musikdateien per Drag-and-Drop ins Fenster.
+Laden Sie die Windows-Ausfuehrungsdatei über die Seite Releases herunter oder starten Sie die Python-Quelldateien und ziehen Sie Musikdateien per Drag-and-Drop ins Fenster.
 
 </div>
 
